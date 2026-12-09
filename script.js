@@ -60,7 +60,7 @@ tombolDetail.forEach((tombol) => {
     detailGambar.src = gambar;
     detailGambar.alt = nama;
 
-    const nomorWhatsApp = "6282333497811";
+    const nomorWhatsApp = "6283867891104";
 
     const pesan = `Halo TEFA Bakery, saya ingin memesan ${nama} dengan harga ${harga}.`;
 
